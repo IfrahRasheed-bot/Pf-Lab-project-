@@ -1,0 +1,19 @@
+B101|The C Programming Language|Brian Kernighan|Programming|1|Huzaifa|2026-12-24
+B102|Clean Code|Robert C. Martin|Programming|0||
+B103|Starting Out with C++|Tony Gaddis|Programming|0||
+B104|Introduction to Algorithms|Thomas Cormen|Programming|0||
+B105|A Brief History of Time|Stephen Hawking|Science|0||
+B106|Cosmos|Carl Sagan|Science|1|Sara Ahmed|2026-12-10
+B107|Astrophysics in a Hurry|Neil deGrasse Tyson|Science|0||
+B108|The Selfish Gene|Richard Dawkins|Science|0||
+B109|Discrete Mathematics|Kenneth Rosen|Math|0||
+B110|Calculus Early Transcendentals|James Stewart|Math|0||
+B111|Linear Algebra Done Right|Sheldon Axler|Math|0||
+B112|Sapiens|Yuval Noah Harari|History|0||
+B113|Guns, Germs, and Steel|Jared Diamond|History|1|Bilal Tariq|2026-12-18
+B114|The Silk Roads|Peter Frankopan|History|0||
+B115|To Kill a Mockingbird|Harper Lee|Literature|0||
+B116|1984|George Orwell|Literature|0||
+B117|The Alchemist|Paulo Coelho|Literature|0||
+B118|Pride and Prejudice|Jane Austen|Literature|0||
+14562|harry porter|J.KRowling|Literature|0||
