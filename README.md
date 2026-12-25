@@ -1,4 +1,4 @@
-# 📚 Smart Library Management System
+#  Smart Library Management System
 ### Programming Fundamentals – Semester Project
 
 ## 1. Introduction
